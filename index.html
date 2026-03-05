@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحتي الاحترافية</title>
+    <style>
+        /* CSS - لتنسيق الألوان والشكل */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 350px;
+            width: 90%;
+        }
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            background-color: #007bff;
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+        h1 { color: #333; margin-bottom: 0.5rem; }
+        p { color: #666; line-height: 1.6; }
+        .btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 1rem;
+        }
+        .btn:hover { background-color: #0056b3; }
+        #message { margin-top: 15px; font-weight: bold; color: #28a745; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="profile-img">👤</div>
+        <h1>مرحباً بك!</h1>
+        <p>هذه صفحة ويب متكاملة صُممت باستخدام HTML و CSS. يمكنك تعديل هذا النص لوصف نفسك أو مشروعك.</p>
+        
+        <button class="btn" onclick="sayHello()">اضغط هنا</button>
+        
+        <div id="message"></div>
+    </div>
+
+    <script>
+        // JavaScript - لإضافة تفاعل
+        function sayHello() {
+            const msgDiv = document.getElementById('message');
+            msgDiv.innerHTML = "شكراً لزيارتك! 😊";
+            
+            // تغيير لون الخلفية عشوائياً عند الضغط
+            const colors = ['#f4f7f6', '#e1f5fe', '#fff3e0', '#f1f8e9'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+
+</body>
+</html>
